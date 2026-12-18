@@ -1,0 +1,14 @@
+Day 1 Data Ingestion - Quality Summary
+========================================
+Unique amfi_code in fund_master: 40
+Unique amfi_code in nav_history: 40
+Missing in nav_history: []
+Extra in nav_history: []
+NAV date range: 2022-01-03 to 2026-05-29
+
+Anomalies Noted:
+- 04_monthly_sip_inflows.csv: 12 NaN values in yoy_growth_pct (expected for base year 2022).
+- 01_fund_master.csv: sub_category contains both 'Index/ETF' and 'Index'.
+- 09_portfolio_holdings (1).csv was an exact duplicate and removed.
+- 07_scheme_performance.csv was not in the uploaded batch.
+- Date columns are currently string (object) dtype and will be converted to datetime in Day 2 ETL.
