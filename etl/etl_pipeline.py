@@ -19,7 +19,7 @@ def clean_nav_history() -> pd.DataFrame:
     df = df.dropna(subset=["amfi_code", "date", "nav"])
     df = df[df["nav"] > 0].drop_duplicates(subset=["amfi_code", "date"]).sort_values(["amfi_code", "date"])
 
-    # Forward-fill missing NAVs per scheme across calendar days for holiday/weekend continuity
+    
     cleaned_parts = []
     for code, grp in df.groupby("amfi_code", sort=False):
         full_idx = pd.date_range(grp["date"].min(), grp["date"].max(), freq="D")
@@ -65,7 +65,7 @@ def clean_scheme_performance(master_df: pd.DataFrame) -> pd.DataFrame:
         if "expense_ratio_pct" in df.columns:
             df["expense_ratio_flag"] = ~df["expense_ratio_pct"].between(0.1, 2.5)
     else:
-        # Fallback placeholder so schema/DB pipeline stays runnable until source CSV arrives
+        
         df = master_df[["amfi_code", "expense_ratio_pct"]].copy()
         df["return_1y_pct"] = None
         df["return_3y_pct"] = None
@@ -108,7 +108,7 @@ def main() -> None:
             df.to_csv(PROCESSED_DIR / fname.replace(".csv", "_clean.csv"), index=False)
             cleaned_tables[table_name] = df
 
-    # Build dim_date from NAV + transaction dates
+    
     dates = pd.to_datetime(
         pd.concat([nav_clean["date"], tx_clean["transaction_date"]], ignore_index=True).dropna().unique()
     ).sort_values()
