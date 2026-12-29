@@ -1,0 +1,196 @@
+{
+  "01_fund_master.csv": {
+    "status": "OK",
+    "resolved_file": "01_fund_master.csv",
+    "rows": 40,
+    "cols": 15,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "amfi_code",
+      "fund_house",
+      "scheme_name",
+      "category",
+      "sub_category",
+      "plan",
+      "launch_date",
+      "benchmark",
+      "expense_ratio_pct",
+      "exit_load_pct",
+      "min_sip_amount",
+      "min_lumpsum_amount",
+      "fund_manager",
+      "risk_category",
+      "sebi_category_code"
+    ]
+  },
+  "02_nav_history.csv": {
+    "status": "OK",
+    "resolved_file": "02_nav_history.csv",
+    "rows": 46000,
+    "cols": 3,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "amfi_code",
+      "date",
+      "nav"
+    ]
+  },
+  "03_aum_by_fund_house.csv": {
+    "status": "OK",
+    "resolved_file": "03_aum_by_fund_house.csv",
+    "rows": 90,
+    "cols": 5,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "date",
+      "fund_house",
+      "aum_lakh_crore",
+      "aum_crore",
+      "num_schemes"
+    ]
+  },
+  "04_monthly_sip_inflows.csv": {
+    "status": "OK",
+    "resolved_file": "04_monthly_sip_inflows.csv",
+    "rows": 48,
+    "cols": 6,
+    "nulls": 12,
+    "exact_duplicates": 0,
+    "columns": [
+      "month",
+      "sip_inflow_crore",
+      "active_sip_accounts_crore",
+      "new_sip_accounts_lakh",
+      "sip_aum_lakh_crore",
+      "yoy_growth_pct"
+    ]
+  },
+  "05_category_inflows.csv": {
+    "status": "OK",
+    "resolved_file": "05_category_inflows.csv",
+    "rows": 144,
+    "cols": 3,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "month",
+      "category",
+      "net_inflow_crore"
+    ]
+  },
+  "06_industry_folio_count.csv": {
+    "status": "OK",
+    "resolved_file": "06_industry_folio_count.csv",
+    "rows": 21,
+    "cols": 6,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "month",
+      "total_folios_crore",
+      "equity_folios_crore",
+      "debt_folios_crore",
+      "hybrid_folios_crore",
+      "others_folios_crore"
+    ]
+  },
+  "07_scheme_performance.csv": {
+    "status": "OK",
+    "resolved_file": "07_scheme_performance.csv",
+    "rows": 40,
+    "cols": 19,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "amfi_code",
+      "scheme_name",
+      "fund_house",
+      "category",
+      "plan",
+      "return_1yr_pct",
+      "return_3yr_pct",
+      "return_5yr_pct",
+      "benchmark_3yr_pct",
+      "alpha",
+      "beta",
+      "sharpe_ratio",
+      "sortino_ratio",
+      "std_dev_ann_pct",
+      "max_drawdown_pct",
+      "aum_crore",
+      "expense_ratio_pct",
+      "morningstar_rating",
+      "risk_grade"
+    ]
+  },
+  "08_investor_transactions.csv": {
+    "status": "OK",
+    "resolved_file": "08_investor_transactions.csv",
+    "rows": 40,
+    "cols": 19,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "amfi_code",
+      "scheme_name",
+      "fund_house",
+      "category",
+      "plan",
+      "return_1yr_pct",
+      "return_3yr_pct",
+      "return_5yr_pct",
+      "benchmark_3yr_pct",
+      "alpha",
+      "beta",
+      "sharpe_ratio",
+      "sortino_ratio",
+      "std_dev_ann_pct",
+      "max_drawdown_pct",
+      "aum_crore",
+      "expense_ratio_pct",
+      "morningstar_rating",
+      "risk_grade"
+    ]
+  },
+  "09_portfolio_holdings.csv": {
+    "status": "OK",
+    "resolved_file": "09_portfolio_holdings.csv",
+    "rows": 322,
+    "cols": 8,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "amfi_code",
+      "stock_symbol",
+      "stock_name",
+      "sector",
+      "weight_pct",
+      "market_value_cr",
+      "current_price_inr",
+      "portfolio_date"
+    ]
+  },
+  "10_benchmark_indices.csv": {
+    "status": "OK",
+    "resolved_file": "10_benchmark_indices.csv",
+    "rows": 8050,
+    "cols": 3,
+    "nulls": 0,
+    "exact_duplicates": 0,
+    "columns": [
+      "date",
+      "index_name",
+      "close_value"
+    ]
+  },
+  "_amfi_validation": {
+    "master_count": 40,
+    "perf_matched_master": 40,
+    "nav_matched_master": 40,
+    "perf_missing_from_master": [],
+    "nav_missing_from_master": []
+  }
+}

@@ -1,8 +1,24 @@
-﻿__pycache__/
+﻿# Python / Jupyter
+__pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
 .ipynb_checkpoints/
-venv/
 .venv/
-.env
-*.db
-*.sqlite3
+venv/
+env/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large data / SQLite (keep CSVs only if intentionally tracked)
+data/processed/*.db
+data/processed/*.db-journal
+data/processed/*.db-wal
+data/processed/*.db-shm
+
+# Temporary Power BI lock files
+~$*
