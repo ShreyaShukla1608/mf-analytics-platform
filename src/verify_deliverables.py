@@ -6,14 +6,14 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 
 REQUIRED_FILES = [
-    # Raw & DB
+
     ROOT / "data" / "raw" / "07_scheme_performance.csv",
     ROOT / "data" / "processed" / "mf_analytics.db",
-    # Pipeline scripts
+
     ROOT / "src" / "data_ingestion.py",
     ROOT / "src" / "load_sqlite.py",
     ROOT / "src" / "recommender.py",
-    # Notebooks & analytics outputs
+    
     ROOT / "notebooks" / "Performance_Analytics.ipynb",
     ROOT / "notebooks" / "EDA_Analysis.ipynb",
     ROOT / "notebooks" / "Advanced_Analytics.ipynb",
@@ -23,7 +23,7 @@ REQUIRED_FILES = [
     ROOT / "reports" / "var_cvar_report.csv",
     ROOT / "reports" / "benchmark_comparison.png",
     ROOT / "reports" / "rolling_sharpe_chart.png",
-    # Dashboard deliverables
+    
     ROOT / "bluestock_mf_dashboard.pbix",
     ROOT / "Dashboard.pdf",
     ROOT / "reports" / "dashboard" / "page1_industry_overview.png",
